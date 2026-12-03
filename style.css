@@ -1,0 +1,35 @@
+body{
+    background-colour:lightblue;
+    font-family: Arial, sans-serif;
+    color:darkblue;
+    text-align:center;
+    margin:30px;
+
+}
+h1{
+    color:purple;
+    background-color:lightpink;
+    padding:15px;
+}
+h2{
+    color:darkred;
+}
+p{
+    font-size:18px;
+}
+ul,ol{
+    display:inline-block;
+    text-align:left;
+}
+table{
+    margin:auto;
+    border-collapse:collapse;
+    width:70%
+}
+th,td{
+    border:2px solid black;
+    padding:12px;
+}
+th{
+    background-color:pink;
+}
